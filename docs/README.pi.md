@@ -202,6 +202,12 @@ cd /path/to/superpowers && git pull
 pi remove https://github.com/obra/superpowers
 ```
 
+For local path installs:
+
+```bash
+pi remove /path/to/superpowers
+```
+
 For symlink installs:
 
 ```bash
